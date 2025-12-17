@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+.cache/
+# Don't commit real keys
+src/environments/environment.ts
+.DS_Store
+Thumbs.db
